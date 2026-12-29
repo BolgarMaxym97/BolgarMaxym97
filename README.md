@@ -11,7 +11,7 @@
 <td width="50%" valign="top" align="center">
 <a href="https://recorder.uagamehub.com/"><img src="https://raw.githubusercontent.com/BolgarMaxym97/BolgarMaxym97/HEAD/images/3ds-recorder.png" width="100%" alt="3DS Recorder"></a>
 <h3>3DS Recorder</h3>
-<p>Records the whole Nintendo 3DS screen with sound, makes an MP4 on the console and sends it to your phone via QR code. 19k+ downloads.</p>
+<p>Records the whole Nintendo 3DS screen with sound, makes an MP4 on the console and sends it to your phone via QR code. 20k+ downloads.</p>
 <p><a href="https://recorder.uagamehub.com/"><b>Website</b></a> · <a href="https://github.com/BolgarMaxym97/3ds-recorder"><b>Code</b></a></p>
 <img src="https://img.shields.io/github/stars/BolgarMaxym97/3ds-recorder?style=flat" alt="GitHub stars">
 </td>
